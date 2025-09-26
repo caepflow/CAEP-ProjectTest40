@@ -1,0 +1,24 @@
+id: f9c168d2-6b17-41c5-910c-400f97625092
+name: Application
+type: application
+description: Application layer
+author: CodeArchitects
+namespace: Ca.CaepFlow
+modelNamespace: Ca.CaepFlow.Model
+rootNamespace: Ca.CaepFlow.Containers
+baseApiUrl: ca/caepflow
+isFederable: true
+interactions:
+- type: domain
+  targetId: 552c8aba-f4fc-40e1-986f-21580f3514f5
+  level: component
+- type: service
+  targetId: f705f5a9-0fad-4f70-bdf6-f361d5a90ada
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    component:
+      x: 140.5
+      y: 80.5
